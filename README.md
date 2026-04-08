@@ -71,8 +71,6 @@ Easy-to-understand workflow
 └── README.md
 
 🌍 Applications
-
-
 Solar power plants
 Smart grids
 Energy management systems
