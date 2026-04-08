@@ -14,6 +14,8 @@ To predict solar panel power output using machine learning models
 To analyze the impact of environmental factors like irradiance, temperature, and humidity
 To compare performance of multiple ML algorithms
 To identify the best model for accurate solar forecasting
+
+
 ⚙️ Technologies Used
 Python
 NumPy
@@ -21,12 +23,16 @@ Pandas
 Matplotlib
 Scikit-learn
 XGBoost
+
+
 📊 Machine Learning Models Used
 Random Forest (RF)
 Gradient Boosting
 XGBoost
 Support Vector Machine (SVM)
 Multi-Layer Perceptron (MLP)
+
+
 🧠 Methodology
 Data Collection (Synthetic / Site-Specific Irradiance Data)
 Data Preprocessing
@@ -38,16 +44,22 @@ R² Score
 Mean Absolute Error (MAE)
 Mean Squared Error (MSE)
 Performance Comparison
+
+
 📈 Results
 Random Forest showed high overall accuracy
 XGBoost performed well on unseen test data
 Some models showed overfitting (good training but weak testing performance)
 Ensemble models provided better prediction stability
+
+
 🚀 Features
 Multiple ML model comparison
 Synthetic dataset simulation
 Visualization of predictions
 Performance evaluation metrics
+
+
 Easy-to-understand workflow
 📂 Project Structure
 ├── data/
@@ -57,7 +69,10 @@ Easy-to-understand workflow
 ├── app/ (optional UI)
 ├── main.py
 └── README.md
+
 🌍 Applications
+
+
 Solar power plants
 Smart grids
 Energy management systems
@@ -71,8 +86,8 @@ Use real-time dataset instead of synthetic data
 Develop hybrid ML models
 Deploy as a web application
 Integrate IoT-based real-time data
-👨‍💻 Author
 
+👨‍💻 Author
 Kavya Tirupathi
 🔗 GitHub: https://github.com/Kavyatirupathi1537
 
